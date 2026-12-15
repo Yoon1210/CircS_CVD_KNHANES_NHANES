@@ -1,0 +1,12 @@
+/data/
+*.sas7bdat
+*.sas7bcat
+*.xpt
+*.log
+*.lst
+*.csv
+*.xlsx
+.env
+.env.*
+Thumbs.db
+.DS_Store
